@@ -12,7 +12,7 @@
 
 Your answer:
 
-The second paragraph shows the red colour because the ID selector `#special` has higher specificity than the class selector `.note`. Therefore, the colour defined by `#special` takes priority over the colour defined by `.note`.
+The second paragraph shows the blue colour because the ID selector `#special` has higher specificity than the class selector `.note`. Therefore, the colour defined by `#special` takes priority over the colour defined by `.note`.
 
 ## Q2. What is the difference between `padding` and `margin`? Which one gets the card's background colour?
 

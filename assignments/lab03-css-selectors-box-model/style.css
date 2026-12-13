@@ -4,43 +4,43 @@
 
 * {
   box-sizing: border-box;
-  }
+}
 
 /* Body styling */
 body {
-font-family: Arial, sans-serif;
-color: #333333;
-background-color: rgb(245, 245, 245);
-margin: 20px;
+  font-family: Arial, sans-serif;
+  color: #333333;
+  background-color: rgb(245, 245, 245);
+  margin: 20px;
 }
 
 /* Main heading */
 h1 {
-color: tomato;
-text-align: center;
+  color: tomato;
+  text-align: center;
 }
 
 /* Tagline */
 .tagline {
-font-size: 18px;
-text-align: center;
+  font-size: 18px;
+  text-align: center;
 }
 
 /* Card styling */
 .card {
-width: 300px;
-padding: 16px;
-border: 2px solid black;
-margin: 20px;
-background-color: lightyellow;
+  width: 300px;
+  padding: 16px;
+  border: 2px solid black;
+  margin: 20px;
+  background-color: lightyellow;
 }
 
 /* Note paragraph */
 .note {
-color: green;
+  color: green;
 }
 
 /* ID selector */
 #special {
-color: blue;
+  color: blue;
 }
